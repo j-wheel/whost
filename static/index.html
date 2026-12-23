@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>whost</title>
+	<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+	<header class="bar">
+		<a class="brand" href="/">whost</a>
+		<input id="search" type="search" placeholder="Search  /" autocomplete="off" spellcheck="false">
+		<span id="count" class="muted"></span>
+		<label class="btn primary">Upload<input id="picker" type="file" accept="image/*" multiple hidden></label>
+		<button id="signout" class="btn" title="Lock this device (requires the PIN again)">Lock</button>
+	</header>
+	<nav id="albums" class="albums" hidden></nav>
+	<main id="grid" class="grid"></main>
+	<p id="empty" class="empty" hidden></p>
+	<div id="drop" class="drop" hidden>
+		<div>Drop to upload</div>
+	</div>
+	<div id="viewer" class="viewer" hidden>
+		<div class="vbar">
+			<input id="vtitle" class="vtitle" spellcheck="false" title="Click to rename">
+			<input id="valbum" class="valbum" list="albumlist" placeholder="album" spellcheck="false"
+					title="Move to album">
+			<datalist id="albumlist"></datalist>
+			<span id="vinfo" class="muted vinfo"></span>
+			<div class="vactions">
+				<button id="zout" class="btn" title="Zoom out (-)">&minus;</button>
+				<button id="zlevel" class="btn zlevel" title="Fit / 100% (0)">100%</button>
+				<button id="zin" class="btn" title="Zoom in (+)">+</button>
+				<button id="copy" class="btn">Copy link</button>
+				<a id="download" class="btn">Download</a>
+				<button id="del" class="btn danger" title="Delete (Del)">Delete</button>
+				<button id="close" class="btn" title="Close (Esc)">&times;</button>
+			</div>
+		</div>
+		<div id="stage" class="stage">
+			<img id="vimg" alt="" draggable="false">
+			<button id="prev" class="nav prev" title="Previous (Left)">&lsaquo;</button>
+			<button id="next" class="nav next" title="Next (Right)">&rsaquo;</button>
+		</div>
+	</div>
+	<div id="toast" class="toast" hidden></div>
+	<script src="/static/app.js"></script>
+</body>
+</html>
